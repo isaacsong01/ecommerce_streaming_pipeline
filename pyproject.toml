@@ -1,0 +1,21 @@
+[project]
+name = "ecommerce-streaming-pipeline"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "boto3>=1.40.38",
+    "kafka-python>=2.2.15",
+    "pandas>=2.3.2",
+    "pyspark>=4.0.1",
+    "python-dotenv>=1.1.1",
+    "requests>=2.32.5",
+]
+
+[dependency-groups]
+dev = [
+    "black>=25.9.0",
+    "isort>=6.0.1",
+    "pytest>=8.4.2",
+]
